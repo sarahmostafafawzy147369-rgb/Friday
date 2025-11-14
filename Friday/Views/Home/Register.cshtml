@@ -1,0 +1,34 @@
+﻿@model Friday.Models.User;
+<div class="container mt-4">
+    <div class="card shadow-lg p-4 rounded">
+        <h2 class="text-center ">Login Page</h2>
+        <form asp-action="Register" method="post">
+            <div class="mb-3">
+                <label asp-for="Name" class="form-label">User Name</label>
+                <input asp-for="Name" class="form-control" placeholder="Enter ypur name" />
+                <span asp-validatiov-for="Nam" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Password" class="form-label fw-bold">User password</label>
+                <input asp-for="Password" class="form-control" placeholder="Enter ypur Password" />
+                <span asp-validatiov-for="Password" class="text-danger"></span>
+            </div>
+            <div>
+                <h1>User Gender</h1><hr />
+                <div class="form-check form-check-inline">
+                    <input id="Famal" asp-for="gender" value="Famale" type="radio" class="form-check-input" />
+                    <label for="Famal" class=" form-check-label fw-bold">Famale</label>
+                </div>               
+                <div class="form-check form-check-inline">
+                    <input id="malee" asp-for="gender" value="Male" type="radio" class="form-check-input" />
+                    <label for="malee" class=" form-check-label fw-bold"></label>
+                </div>               
+            </div>
+            <div>
+                <button type="submit" class="btn btn w-100  text-primary">
+                    Login
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
